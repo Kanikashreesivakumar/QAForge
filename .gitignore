@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Builds & outputs
+dist/
+build/
+coverage/
+*.log
+
+# Test artifacts
+tests/e2e/playwright-report/
+tests/e2e/test-results/
+tests/api/newman-reports/
+tests/performance/reports/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
